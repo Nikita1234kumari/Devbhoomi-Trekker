@@ -1,17 +1,14 @@
-<<<<<<< HEAD
-import Navbar from "../components/Navbar.jsx";
-import Hero from "../components/Hero.jsx";
-import Treks from "../components/Treks.jsx";
-import About from "../components/About.jsx";
-import CTA from "../components/CTA.jsx";
-import Footer from "../components/Footer.jsx";
-=======
 import { Link } from "react-router-dom";
->>>>>>> 7cb0720 (frontend bigad diya)
+import Navbar from "../components/Navbar.jsx";
+import Treks from "../components/Treks.jsx";
+import Footer from "../components/Footer.jsx";
 
 function Home() {
   return (
     <div>
+
+      {/* Navbar */}
+      <Navbar />
 
       {/* HERO SECTION */}
       <section className="relative h-screen w-full overflow-hidden">
@@ -60,6 +57,7 @@ function Home() {
                 <button className="border border-white text-white hover:bg-white hover:text-black px-8 py-4 rounded-2xl text-lg font-semibold duration-300">
                   Watch Video
                 </button>
+
               </div>
             </div>
           </div>
@@ -82,6 +80,7 @@ function Home() {
               experiences with expert guides,
               premium camping and safe adventures.
             </p>
+
           </div>
 
           {/* Cards */}
@@ -97,6 +96,7 @@ function Home() {
                 Certified and experienced trek leaders
                 for safe adventures.
               </p>
+
             </div>
 
             <div className="bg-gray-100 p-10 rounded-3xl hover:-translate-y-3 duration-300">
@@ -109,6 +109,7 @@ function Home() {
                 Beautiful camping locations
                 with breathtaking views.
               </p>
+
             </div>
 
             <div className="bg-gray-100 p-10 rounded-3xl hover:-translate-y-3 duration-300">
@@ -121,10 +122,18 @@ function Home() {
                 Premium trekking experiences
                 at affordable prices.
               </p>
+
             </div>
           </div>
         </div>
       </section>
+
+      {/* Treks Section */}
+      <Treks />
+
+      {/* Footer */}
+      <Footer />
+
     </div>
   );
 }
