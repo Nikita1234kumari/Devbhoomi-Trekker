@@ -2,20 +2,25 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Link } from "react-router-dom";
 
+import devbhoomiTrekkerIcon from "../assets/images/TransparentIcon.png";
+
 const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 w-full z-50 bg-black/40 backdrop-blur-md border-b border-white/20">
+    <header className="fixed top-0 left-0 w-full z-50 bg-black/20 backdrop-blur-md border-b border-white/20">
 
       <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
 
         {/* Logo */}
-        <Link to="/">
-          <h1
-            style={{ color: "#4ade80" }}
-            className="text-3xl font-bold"
-          >
+        <Link to="/" className="flex items-center gap-3">
+          <img
+            src={devbhoomiTrekkerIcon}
+            alt="Devbhoomi Trekkers Logo"
+            className="w-12 h-12 md:w-14 md:h-14 object-contain scale-150"
+          />
+
+          <h1 className="text-2xl md:text-3xl font-bold text-green-500 leading-none">
             Devbhoomi Trekkers
           </h1>
         </Link>

@@ -1,13 +1,15 @@
-// src/pages/About.jsx
 import Navbar from "../components/Navbar.jsx";
 import Footer from "../components/Footer.jsx";
+import { Link } from "react-router-dom";
+
+import devbhoomiTrekkerBg from "../assets/images/DevbhoomiTrekkersBg.png"
 
 function About() {
     return (
         <>
             <Navbar />
 
-            <section className="pt-32 pb-24 px-6 bg-white">
+            <section className="pt-32 pb-24 px-6 bg-gray-200">
 
                 <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
 
@@ -25,7 +27,7 @@ function About() {
                             Devbhoomi Trekkers is a trekking and
                             adventure organization based in Uttarakhand.
                             We organize safe and unforgettable Himalayan
-                            experiences for trekkers across India.
+                            experiences for trekkers across Uttrakhand.
                         </p>
 
                         <p className="mt-6 text-gray-600 leading-8 text-lg">
@@ -34,17 +36,21 @@ function About() {
                             is to connect people with nature.
                         </p>
 
-                        <button className="mt-10 bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-2xl">
+                        <Link
+                            to="/treks"
+                            className="inline-block mt-10 bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-2xl font-semibold transition duration-300 shadow-lg hover:shadow-xl"
+                        >
                             Explore Treks
-                        </button>
+                        </Link>
+
                     </div>
 
                     {/* Right */}
                     <div>
 
                         <img
-                            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
-                            alt=""
+                            src={devbhoomiTrekkerBg}
+                            alt="bg-image"
                             className="rounded-3xl shadow-2xl"
                         />
                     </div>
