@@ -23,7 +23,7 @@ const Hero = () => {
         </h1>
 
         <p className="mt-6 text-lg md:text-2xl text-gray-300 leading-relaxed">
-          Discover breathtaking Himalayan treks, unforgettable adventures,
+          Discover breathtaking Mountains treks, unforgettable adventures,
           and the beauty of the wild.
         </p>
 

@@ -1,14 +1,23 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Home from "./pages/Home";
-import Treks from "./pages/Treks";
+import HomePage from "./pages/Home";
+import TreksPage from "./pages/Treks";
+import ContactPage from "./pages/Contact";
+import TrekDetailsPage from "./pages/TrekDetails";
+import AbouttPage from "./pages/About";
+import DestinationPage from "./pages/Destination";
+
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/treks" element={<Treks />} />
+        <Route path="/" element={<HomePage />} />
+        <Route path="/treks" element={<TreksPage />} />
+        <Route path="/contact" element={<ContactPage />} />
+        <Route path="/about" element={<AbouttPage />} />
+        <Route path="/trek-details" element={<TrekDetailsPage />} />
+        <Route path="/destinations" element={<DestinationPage />} />
       </Routes>
     </BrowserRouter>
   );

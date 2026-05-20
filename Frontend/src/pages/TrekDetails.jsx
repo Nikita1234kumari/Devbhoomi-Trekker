@@ -1,7 +1,7 @@
 // src/pages/TrekDetails.jsx
 
-import Navbar from "../components/layout/Navbar";
-import Footer from "../components/layout/Footer";
+import Navbar from "../components/Navbar.jsx";
+import Footer from "../components/Footer.jsx";
 import { useParams } from "react-router-dom";
 
 const trekData = {

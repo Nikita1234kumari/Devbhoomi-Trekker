@@ -1,7 +1,7 @@
 // src/pages/Treks.jsx
 
-import Navbar from "../components/layout/Navbar";
-import Footer from "../components/layout/Footer";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 import TrekCard from "../components/trek/TrekCard";
 
 const treks = [

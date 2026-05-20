@@ -1,7 +1,6 @@
 // src/pages/About.jsx
-
-import Navbar from "../components/layout/Navbar";
-import Footer from "../components/layout/Footer";
+import Navbar from "../components/Navbar.jsx";
+import Footer from "../components/Footer.jsx";
 
 function About() {
     return (
