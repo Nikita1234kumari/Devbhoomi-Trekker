@@ -8,7 +8,7 @@ const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 w-full z-50 bg-black/20 backdrop-blur-md border-b border-white/20">
+    <header className="fixed top-0 left-0 w-full z-50 bg-gray-900 text-white shadow-md">
 
       <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
 
