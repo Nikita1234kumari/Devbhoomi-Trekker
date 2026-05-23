@@ -1,96 +1,76 @@
-import React from "react";
+// src/pages/Destinations.jsx
 
-const destinations = [
-  {
-    id: 1,
-    name: "Kedarnath",
-    location: "Rudraprayag, Uttarakhand",
-    image: "https://images.unsplash.com/photo-1589987607627-8a9d7e8c3f7b",
-    description: "Spiritual trek with breathtaking Himalayan views.",
-  },
-  {
-    id: 2,
-    name: "Valley of Flowers",
-    location: "Chamoli, Uttarakhand",
-    image: "https://images.unsplash.com/photo-1593642532400-2682810df593",
-    description: "A UNESCO site filled with vibrant alpine flowers.",
-  },
-  {
-    id: 3,
-    name: "Auli",
-    location: "Chamoli, Uttarakhand",
-    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
-    description: "Famous for skiing and snow-covered mountains.",
-  },
-  {
-    id: 4,
-    name: "Har Ki Dun",
-    location: "Uttarkashi, Uttarakhand",
-    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
-    description: "Ancient valley trek with scenic landscapes.",
-  },
-  {
-    id: 5,
-    name: "Chopta Tungnath",
-    location: "Rudraprayag, Uttarakhand",
-    image: "https://images.unsplash.com/photo-1519681393784-d120267933ba",
-    description: "Mini Switzerland of India with temple trek.",
-  },
-  {
-    id: 6,
-    name: "Nag Tibba",
-    location: "Tehri Garhwal",
-    image: "https://images.unsplash.com/photo-1500534623283-312aade485b7",
-    description: "Perfect weekend trek near Mussoorie.",
-  },
-];
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 
-const Destinations = () => {
+function Destinations() {
+  const destinations = [
+    {
+      name: "Kedarkantha",
+      location: "Uttarakhand",
+      image:
+        "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+    },
+    {
+      name: "Har Ki Dun",
+      location: "Uttarakhand",
+      image:
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+    },
+    {
+      name: "Valley of Flowers",
+      location: "Uttarakhand",
+      image:
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
+    },
+  ];
+
   return (
-    <div className="bg-gray-50 min-h-screen">
+    <>
       
-      {/* HEADER */}
-      <div className="bg-green-600 text-white py-16 text-center">
-        <h1 className="text-4xl font-bold">Explore Destinations</h1>
-        <p className="mt-3 text-lg">
-          Discover the most beautiful trekking destinations in Uttarakhand
+      <Navbar />
+
+      {/* Hero Section */}
+      <section className="pt-32 pb-20 bg-black text-white text-center px-6">
+        <h1 className="text-7xl font-bold">Destinations</h1>
+
+        <p className="mt-6 text-gray-300 text-xl max-w-3xl mx-auto leading-8">
+          Explore the best trekking destinations across the Himalayas.
         </p>
-      </div>
+      </section>
 
-      {/* DESTINATION GRID */}
-      <div className="max-w-7xl mx-auto px-6 py-12">
-        <div className="grid md:grid-cols-3 gap-8">
-
-          {destinations.map((place) => (
+      {/* Destination Cards */}
+      <section className="py-24 px-6 bg-gray-100">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+          
+          {destinations.map((item, index) => (
             <div
-              key={place.id}
-              className="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition duration-300"
+              key={index}
+              className="bg-white rounded-2xl overflow-hidden shadow-lg"
             >
               <img
-                src={place.image}
-                alt={place.name}
-                className="h-56 w-full object-cover"
+                src={item.image}
+                alt={item.name}
+                className="h-60 w-full object-cover"
               />
 
-              <div className="p-5">
-                <h2 className="text-xl font-semibold">{place.name}</h2>
-                <p className="text-gray-500 text-sm">{place.location}</p>
+              <div className="p-6">
+                <h2 className="text-2xl font-semibold">{item.name}</h2>
+                <p className="text-gray-500 mt-2">{item.location}</p>
 
-                <p className="text-gray-600 mt-3 text-sm">
-                  {place.description}
-                </p>
-
-                <button className="mt-4 w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700">
-                  View Details
+                <button className="mt-4 bg-black text-white px-4 py-2 rounded-lg">
+                  Explore
                 </button>
               </div>
             </div>
           ))}
 
         </div>
-      </div>
-    </div>
+      </section>
+
+      <Footer />
+    </>
   );
-};
+}
 
 export default Destinations;

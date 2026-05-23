@@ -6,6 +6,7 @@ import ContactPage from "./pages/Contact";
 import TrekDetailsPage from "./pages/TrekDetails";
 import AbouttPage from "./pages/About";
 import DestinationPage from "./pages/Destination";
+import Gallery from "./pages/Gallery.jsx";
 
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
         <Route path="/about" element={<AbouttPage />} />
         <Route path="/trek-details" element={<TrekDetailsPage />} />
         <Route path="/destinations" element={<DestinationPage />} />
+        <Route path="/gallery" element={<Gallery />} />
       </Routes>
     </BrowserRouter>
   );
