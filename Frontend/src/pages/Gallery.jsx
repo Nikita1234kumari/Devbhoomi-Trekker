@@ -1,6 +1,6 @@
 // src/pages/Gallery.jsx
 
-import Navbar from "../components/Navbar";;
+import Navbar from "../components/common/Navbar.jsx";
 
 const images = [
   "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
