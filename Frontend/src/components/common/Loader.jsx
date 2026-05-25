@@ -1,5 +1,3 @@
-// src/components/common/Loader.jsx
-
 function Loader() {
     return (
         <div className="fixed inset-0 bg-black flex items-center justify-center z-[9999]">

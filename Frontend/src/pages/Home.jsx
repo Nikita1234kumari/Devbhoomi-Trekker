@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
-import Navbar from "../components/Navbar.jsx";
-import Treks from "../components/Treks.jsx";
-import Footer from "../components/Footer.jsx";
+import Navbar from "../components/common/Navbar.jsx";
+import Treks from "../components/home/Treks.jsx";
+import Footer from "../components/common/Footer.jsx";
+import bgImage from "../assets/images/WebBg.png";
 
 function Home() {
   return (
@@ -15,7 +16,7 @@ function Home() {
 
         {/* Background Image */}
         <img
-          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+          src={bgImage}
           alt="mountains"
           className="absolute inset-0 w-full h-full object-cover"
         />
@@ -30,7 +31,7 @@ function Home() {
 
             <div className="max-w-3xl">
 
-              <p className="text-green-400 text-xl font-semibold mb-5">
+              <p className="text-green-500 text-xl font-semibold mb-5">
                 Explore The Mountains
               </p>
 

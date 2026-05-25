@@ -1,5 +1,3 @@
-// src/components/common/SectionTitle.jsx
-
 function SectionTitle({ title, subtitle }) {
     return (
         <div className="text-center">

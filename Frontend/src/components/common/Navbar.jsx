@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Link } from "react-router-dom";
 
-import devbhoomiTrekkerIcon from "../assets/images/TransparentIcon.png";
+import devbhoomiTrekkerIcon from "../../assets/images/TransparentIcon.png";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
@@ -20,9 +20,9 @@ const Navbar = () => {
             className="w-12 h-12 md:w-14 md:h-14 object-contain scale-150"
           />
 
-          <h1 className="text-2xl md:text-3xl font-bold text-green-500 leading-none">
-            Devbhoomi Trekkers
-          </h1>
+          <h2 className="text-4xl font-bold">
+            Devbhoomi <span className="text-green-500">Trekkers</span>
+          </h2>
         </Link>
 
         {/* Desktop Menu */}

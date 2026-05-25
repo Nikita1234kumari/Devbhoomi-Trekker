@@ -1,5 +1,3 @@
-// src/components/layout/Footer.jsx
-
 import {
   FaFacebookF,
   FaInstagram,

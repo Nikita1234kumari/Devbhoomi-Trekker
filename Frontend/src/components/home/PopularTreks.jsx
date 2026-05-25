@@ -48,7 +48,7 @@ function PopularTreks() {
                     <div>
 
                         <h2 className="text-5xl font-bold">
-                            Popular Treks
+                            Popular
                         </h2>
 
                         <p className="mt-4 text-gray-500 text-lg">

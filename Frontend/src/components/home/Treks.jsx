@@ -1,7 +1,7 @@
 import TrekCard from "./TrekCard";
 
-import trek1 from "../assets/images/HarKiDhun.png";
-import trek2 from "../assets/images/KedarKantha.png";
+import trek1 from "../../assets/images/HarKiDhun.png";
+import trek2 from "../../assets/images/KedarKantha.png";
 
 const Treks = () => {
   const trekData = [
@@ -30,7 +30,7 @@ const Treks = () => {
         <div className="text-center">
 
           <p className="text-green-500 font-semibold tracking-[0.3em] uppercase">
-            Popular Treks
+            Popular Tre
           </p>
 
           <h2 className="mt-4 text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
