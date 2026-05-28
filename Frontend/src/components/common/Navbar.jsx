@@ -8,17 +8,17 @@ const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 w-full z-50 bg-gray-900 text-white shadow-md">
+    <header className="fixed top-0 left-0 w-full z-50 bg-gray-800 text-white shadow-md">
 
       <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
 
         {/* Logo */}
         <Link to="/" className="flex items-center gap-3">
-          <img
+          {/* <img
             src={devbhoomiTrekkerIcon}
             alt="Devbhoomi Trekkers Logo"
             className="w-12 h-12 md:w-14 md:h-14 object-contain scale-150"
-          />
+          /> */}
 
           <h2 className="text-4xl font-bold">
             Devbhoomi <span className="text-green-500">Trekkers</span>
@@ -67,11 +67,11 @@ const Navbar = () => {
         </ul>
 
         {/* Button */}
-        <Link to="/booking">
+        {/* <Link to="/booking">
           <button className="hidden md:block bg-green-500 hover:bg-green-600 transition text-white px-6 py-3 rounded-full">
             Book Now
           </button>
-        </Link>
+        </Link> */}
 
         {/* Mobile Menu Button */}
         <div
@@ -111,11 +111,11 @@ const Navbar = () => {
               <li>Contact</li>
             </Link>
 
-            <Link to="/booking" onClick={() => setOpen(false)}>
+            {/* <Link to="/booking" onClick={() => setOpen(false)}>
               <button className="bg-green-500 w-full py-3 rounded-full">
                 Book Now
               </button>
-            </Link>
+            </Link> */}
 
           </ul>
         </div>

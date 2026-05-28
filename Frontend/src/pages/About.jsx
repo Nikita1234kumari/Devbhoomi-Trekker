@@ -9,28 +9,28 @@ function About() {
         <>
             <Navbar />
 
-            <section className="pt-32 pb-24 px-6 bg-gray-200">
+            <section className="pt-32 pb-24 px-6 bg-gray-600">
 
                 <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
 
                     {/* Left */}
                     <div>
 
-                        <h1 className="text-6xl font-bold leading-tight">
+                        <h1 className="text-6xl font-bold text-white leading-tight">
                             About
                             <span className="text-green-600">
                                 {" "}Devbhoomi Trekkers
                             </span>
                         </h1>
 
-                        <p className="mt-8 text-gray-600 leading-8 text-lg">
+                        <p className="mt-8 text-white leading-8 text-lg">
                             Devbhoomi Trekkers is a trekking and
                             adventure organization based in Uttarakhand.
                             We organize safe and unforgettable Himalayan
                             experiences for trekkers across Uttrakhand.
                         </p>
 
-                        <p className="mt-6 text-gray-600 leading-8 text-lg">
+                        <p className="mt-8 text-white leading-8 text-lg">
                             From snow-covered mountains to beautiful
                             valleys and peaceful campsites, our mission
                             is to connect people with nature.

@@ -1,5 +1,3 @@
-// src/components/trek/TrekGallery.jsx
-
 const images = [
     "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
 

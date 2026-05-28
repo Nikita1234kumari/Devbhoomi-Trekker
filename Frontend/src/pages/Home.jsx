@@ -55,9 +55,9 @@ function Home() {
                   Explore Treks
                 </Link>
 
-                <button className="border border-white text-white hover:bg-white hover:text-black px-8 py-4 rounded-2xl text-lg font-semibold duration-300">
+                {/* <button className="border border-white text-white hover:bg-white hover:text-black px-8 py-4 rounded-2xl text-lg font-semibold duration-300">
                   Watch Video
-                </button>
+                </button> */}
 
               </div>
             </div>

@@ -1,19 +1,16 @@
-// src/pages/TrekDetails.jsx
-
 import Navbar from "../components/common/Navbar.jsx";
 import Footer from "../components/common/Footer.jsx";
 import { useParams } from "react-router-dom";
 
 const trekData = {
   1: {
-    title: "Kedarkantha Trek",
-    price: "6999",
-    duration: "5 Days",
+    title: "Har ki Dun",
+    price: "5999",
+    duration: "4 Days",
     altitude: "12,500 ft",
     location: "Uttarakhand",
-    image:
-      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
-  },
+    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
+  }
 };
 
 function TrekDetails() {

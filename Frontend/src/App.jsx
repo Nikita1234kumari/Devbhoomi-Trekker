@@ -7,7 +7,7 @@ import TrekDetailsPage from "./pages/TrekDetails";
 import AbouttPage from "./pages/About";
 import DestinationPage from "./pages/Destination";
 import Gallery from "./pages/Gallery.jsx";
-
+import TrekDetails from "./pages/TrekDetails";
 
 function App() {
   return (
@@ -15,6 +15,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/treks" element={<TreksPage />} />
+        <Route path="/trek/:id" element={<TrekDetails />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/about" element={<AbouttPage />} />
         <Route path="/trek-details" element={<TrekDetailsPage />} />
