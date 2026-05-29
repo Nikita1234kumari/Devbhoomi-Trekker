@@ -6,6 +6,7 @@ import trek2 from "../../assets/images/KedarKantha.png";
 const Treks = () => {
   const trekData = [
     {
+      id: 1,
       image: trek1,
       title: "Har Ki Dun",
       days: "5 Days",
@@ -13,6 +14,7 @@ const Treks = () => {
       buttonText: "View Details"
     },
     {
+      id: 2,
       image: trek2,
       title: "Kedarkantha",
       days: "5 Days",
@@ -22,15 +24,15 @@ const Treks = () => {
   ];
 
   return (
-    <section className="bg-slate-200 py-24 px-6">
+    <section className="bg-gray-300 py-24 px-6">
 
       <div className="max-w-7xl mx-auto">
 
         {/* Heading */}
-        <div className="text-center">
+        <div className="text-center ">
 
           <p className="text-green-500 font-semibold tracking-[0.3em] uppercase">
-            Popular Tre
+            Popular Treks
           </p>
 
           <h2 className="mt-4 text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
@@ -50,7 +52,7 @@ const Treks = () => {
 
           {trekData.map((trek, index) => (
             <TrekCard
-              key={index}
+              key={trek.id} 
               {...trek}
             />
           ))}

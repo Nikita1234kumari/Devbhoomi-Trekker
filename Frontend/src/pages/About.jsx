@@ -9,7 +9,7 @@ function About() {
         <>
             <Navbar />
 
-            <section className="pt-32 pb-24 px-6 bg-gray-600">
+            <section className="pt-32 pb-24 px-6 bg-gray-500">
 
                 <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
 

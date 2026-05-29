@@ -17,7 +17,7 @@ function Destinations() {
       name: "Kedarkantha",
       location: "Uttarakhand",
       image:
-        "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
       buttonText: "Coming Soon",
     },
   ];
@@ -27,8 +27,8 @@ function Destinations() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="pt-32 pb-20 bg-gradient-to-b from-black via-gray-900 to-gray-800 text-white text-center px-6">
-        <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold">
+        <section className="pt-32 pb-20 bg-gray-700 text-white text-center px-6">
+        <h1 className="text-7xl font-bold">
           Destinations
         </h1>
 
@@ -39,19 +39,19 @@ function Destinations() {
       </section>
 
       {/* Destination Cards */}
-      <section className="py-16 md:py-24 px-4 md:px-6 bg-gray-100">
-        <div className="max-w-7xl mx-auto flex flex-wrap justify-center gap-10">
+      <section className="py-16 md:py-24 px-4 md:px-6 bg-gray-500">
+        <div className="max-w-7xl mx-auto flex flex-wrap justify-center gap-10 ">
           {destinations.map((item) => (
             <div
               key={item.id}
-              className="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl duration-300 group"
+              className="w-80 bg-gray-300 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl duration-300 group"
             >
               {/* Image */}
-              <div className="overflow-hidden">
+               <div className="relative overflow-hidden">
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="h-60 w-full object-cover group-hover:scale-110 duration-500"
+                  className="w-full h-56 sm:h-72 md:h-80 object-cover group-hover:scale-110 transition duration-700"
                 />
               </div>
 
@@ -76,7 +76,7 @@ function Destinations() {
                     {item.buttonText}
                   </Link>
                 </div>
-              </div>
+              </div>  
             </div>
           ))}
         </div>

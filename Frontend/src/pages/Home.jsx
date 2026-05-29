@@ -66,7 +66,7 @@ function Home() {
       </section>
 
       {/* FEATURE SECTION */}
-      <section className="py-24 bg-white">
+      <section className="py-24 bg-gray-500">
 
         <div className="max-w-7xl mx-auto px-6">
 
@@ -85,9 +85,9 @@ function Home() {
           </div>
 
           {/* Cards */}
-          <div className="grid md:grid-cols-3 gap-8 mt-20">
+          <div className="grid md:grid-cols-3 gap-8 mt-20 ">
 
-            <div className="bg-gray-100 p-10 rounded-3xl hover:-translate-y-3 duration-300">
+            <div className="bg-gray-300 p-10 rounded-3xl hover:-translate-y-3 duration-300">
 
               <h3 className="text-3xl font-bold">
                 Expert Guides
@@ -100,7 +100,7 @@ function Home() {
 
             </div>
 
-            <div className="bg-gray-100 p-10 rounded-3xl hover:-translate-y-3 duration-300">
+            <div className="bg-gray-300 p-10 rounded-3xl hover:-translate-y-3 duration-300">
 
               <h3 className="text-3xl font-bold">
                 Scenic Camps
@@ -113,7 +113,7 @@ function Home() {
 
             </div>
 
-            <div className="bg-gray-100 p-10 rounded-3xl hover:-translate-y-3 duration-300">
+            <div className="bg-gray-300 p-10 rounded-3xl hover:-translate-y-3 duration-300">
 
               <h3 className="text-3xl font-bold">
                 Affordable Packages

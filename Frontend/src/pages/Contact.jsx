@@ -8,7 +8,7 @@ function Contact() {
         <>
             <Navbar />
 
-            <section className="pt-32 pb-24 px-6 bg-gray-100 min-h-screen">
+            <section className="pt-32 pb-24 px-6 bg-gray-500 min-h-screen">
 
                 <div className="max-w-6xl mx-auto">
 
@@ -26,7 +26,7 @@ function Contact() {
                     <div className="grid lg:grid-cols-2 gap-16 mt-20">
 
                         {/* Form */}
-                        <div className="bg-white rounded-3xl shadow-xl p-10">
+                        <div className="bg-gray-300 rounded-3xl shadow-xl p-10">
 
                             <h2 className="text-3xl font-bold mb-8">
                                 Send Message
@@ -71,7 +71,7 @@ function Contact() {
                                 Let's Plan Your Adventure
                             </h2>
 
-                            <p className="mt-6 text-gray-600 leading-8">
+                            <p className="mt-6 text-white leading-8">
                                 Contact us for trekking bookings,
                                 customized tours, group adventures,
                                 camping, and Himalayan expeditions.
@@ -84,7 +84,7 @@ function Contact() {
                                         Phone
                                     </h3>
 
-                                    <p className="mt-2 text-gray-500">
+                                    <p className="mt-2 text-white">
                                         +91 9876543210
                                     </p>
                                 </div>
@@ -94,7 +94,7 @@ function Contact() {
                                         Email
                                     </h3>
 
-                                    <p className="mt-2 text-gray-500">
+                                    <p className="mt-2 text-white">
                                         devbhoomitrekkers@gmail.com
                                     </p>
                                 </div>
@@ -104,7 +104,7 @@ function Contact() {
                                         Location
                                     </h3>
 
-                                    <p className="mt-2 text-gray-500">
+                                    <p className="mt-2 text-white">
                                         Dehradun, Uttarakhand
                                     </p>
                                 </div>

@@ -9,6 +9,7 @@ import Treks from "../pages/Treks";
 import TrekDetails from "../pages/TrekDetails";
 import About from "../pages/About";
 import Contact from "../pages/Contact";
+import BookNow from "../pages/BookNow";  
 
 function AppRoutes() {
     return (
@@ -19,6 +20,7 @@ function AppRoutes() {
                 <Route path="/trek/:id" element={<TrekDetails />} />
                 <Route path="/about" element={<About />} />
                 <Route path="/contact" element={<Contact />} />
+                <Route path="/book/:id" element={<BookNow />} />
             </Routes>
         </BrowserRouter>
     );
