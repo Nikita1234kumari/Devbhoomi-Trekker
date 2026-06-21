@@ -1,2 +1,3 @@
-# DevbhoomiTrekker
-Trekking website for uttrakhand people
+# Devbhoomi-Trekker
+
+Devbhoomi Trekker – A modern web application for discovering trekking routes and travel destinations.
